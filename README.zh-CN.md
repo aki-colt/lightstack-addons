@@ -2,7 +2,9 @@
 
 [English](README.md) · [格式定义](schema.json) · [示例索引](examples/index.json)
 
-主题与 Lua 来源用同一份索引，按 `Type` 区分。正式[索引](index.json)初始为空。示例使用占位摘要和本地文件名，不供安装。插件、插画和账号数据均留在索引之外。
+[LightStack](https://github.com/aki-colt/lightstack) 官方[扩展索引](index.json)。从 0.0.2 起，打开「设置 → 主题扩展 → 浏览主题」，即可安装免费的东方 Project 非官方同人主题[白玉楼](https://github.com/aki-colt/lightstack-hakugyokurou-theme)。离线安装可从[主题发行页](https://github.com/aki-colt/lightstack-hakugyokurou-theme/releases/latest)下载主题 ZIP，选择「从 ZIP 安装」。
+
+原生客户端安装在本机，网页端安装在服务端当前账号下。主题与 Lua 来源用同一份索引，按 `Type` 区分。示例数据不供安装。插件、插画和账号数据均留在索引之外。
 
 ## 提交与审核
 

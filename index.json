@@ -1,4 +1,36 @@
 {
   "Schema": 1,
-  "Entries": []
+  "Entries": [
+    {
+      "ID": "io.github.aki-colt.hakugyokurou",
+      "Type": "theme",
+      "Name": "白玉楼 · Hakugyokurou",
+      "Author": "aki-colt",
+      "Description": "东方 Project 非官方同人主题。幽幽子与妖梦漫步白玉楼。An unofficial Touhou Project fan theme with cherry blossoms and twilight indigo.",
+      "Repository": "https://github.com/aki-colt/lightstack-hakugyokurou-theme",
+      "Version": "1.3.0",
+      "API": ">=1.0.0 <2.0.0",
+      "LightStack": ">=0.0.2 <1.0.0",
+      "Changes": "独立花印、樱枝搜索框、折扇上传按钮。支持资源字典、样式继承、页面与组件覆盖。",
+      "Capabilities": [
+        "theme.palette",
+        "theme.header",
+        "theme.icons",
+        "theme.layout"
+      ],
+      "Permissions": [],
+      "Icon": {
+        "URL": "https://raw.githubusercontent.com/aki-colt/lightstack-hakugyokurou-theme/634465e59a93d4b4633596031ed28fd728e2505e/icon.jpg",
+        "SHA256": "a79f581fb538f43417401db99bd46b2a0bb0df0fe7f9a38eae2b30b9c815a29b"
+      },
+      "Preview": {
+        "URL": "https://raw.githubusercontent.com/aki-colt/lightstack-hakugyokurou-theme/634465e59a93d4b4633596031ed28fd728e2505e/preview.jpg",
+        "SHA256": "10446fbf6bd30755eab86af49b67cfb49c3d22c2d91bb7e5d797d8aa0b7eefdc"
+      },
+      "Package": {
+        "URL": "https://raw.githubusercontent.com/aki-colt/lightstack-hakugyokurou-theme/634465e59a93d4b4633596031ed28fd728e2505e/hakugyokurou-1.3.0.zip",
+        "SHA256": "c530fe3f25f16717774aa5c947282e6525a8fa4708fb55f9273b27f9640e613e"
+      }
+    }
+  ]
 }

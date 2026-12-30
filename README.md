@@ -2,7 +2,9 @@
 
 [简体中文](README.zh-CN.md) · [Schema](schema.json) · [Examples](examples/index.json)
 
-A metadata catalog for independent themes and Lua sources. The production [index](index.json) starts empty. The example IDs, filenames and hashes are test data. This repository carries no packages, artwork or accounts. The [Playnite submission model](https://github.com/JosefNemec/PlayniteAddonDatabase) inspired the separation of catalog and releases.
+The official [LightStack](https://github.com/aki-colt/lightstack) [index](index.json) for independent themes and Lua sources. From 0.0.2, choose **Settings → Themes → Browse themes** to install [Hakugyokurou](https://github.com/aki-colt/lightstack-hakugyokurou-theme), a free unofficial Touhou Project fan theme. To install offline, download the theme ZIP from its [release](https://github.com/aki-colt/lightstack-hakugyokurou-theme/releases/latest) and choose **Install from ZIP**.
+
+Only metadata lives here. Desktop installs stay on the device. Browser installs belong to your account on the server. The examples contain test data. The [Playnite submission model](https://github.com/JosefNemec/PlayniteAddonDatabase) inspired the separation of catalog and releases.
 
 ## Submit a change
 
