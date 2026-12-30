@@ -121,7 +121,7 @@
               "items": {
                 "enum": [
                   "theme.palette",
-                  "theme.header"
+                  "theme.header", "theme.icons", "theme.layout"
                 ]
               },
               "contains": {
@@ -176,7 +176,7 @@
           "type": "string",
           "minLength": 1,
           "maxLength": 300,
-          "pattern": "^(https://raw\\.githubusercontent\\.com/[A-Za-z0-9_-]+/[A-Za-z0-9._-]+/[0-9a-f]{40,64}/)?[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"
+          "pattern": "^(https://raw\\.githubusercontent\\.com/[A-Za-z0-9_-]+/[A-Za-z0-9._-]+/(?:[0-9a-f]{40}|[0-9a-f]{64})/)?[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"
         },
         "SHA256": {
           "type": "string",

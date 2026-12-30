@@ -14,7 +14,7 @@
       "Changes": "Example only",
       "Capabilities": [
         "theme.palette",
-        "theme.header"
+        "theme.header", "theme.icons", "theme.layout"
       ],
       "Permissions": [],
       "Icon": {
