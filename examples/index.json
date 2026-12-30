@@ -1,0 +1,65 @@
+{
+  "Schema": 1,
+  "Entries": [
+    {
+      "ID": "io.github.aki-colt.hakugyokurou",
+      "Type": "theme",
+      "Name": "白玉楼 · Hakugyokurou",
+      "Author": "aki-colt",
+      "Description": "Cherry blossoms with pine green and twilight indigo.",
+      "Repository": "https://github.com/aki-colt/lightstack-hakugyokurou-theme",
+      "Version": "1.0.0",
+      "API": ">=1.0.0 <2.0.0",
+      "LightStack": ">=0.0.1 <1.0.0",
+      "Changes": "Example only",
+      "Capabilities": [
+        "theme.palette",
+        "theme.header"
+      ],
+      "Permissions": [],
+      "Icon": {
+        "URL": "io.github.aki-colt.hakugyokurou.jpg",
+        "SHA256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "Preview": {
+        "URL": "io.github.aki-colt.hakugyokurou-preview.jpg",
+        "SHA256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "Package": {
+        "URL": "io.github.aki-colt.hakugyokurou-1.0.0.json",
+        "SHA256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      }
+    },
+    {
+      "ID": "org.example.open-books",
+      "Type": "source",
+      "Name": "Open Books (fictional)",
+      "Author": "Example",
+      "Description": "Example metadata for a public-domain book catalog.",
+      "Repository": "https://github.com/example/open-books",
+      "Version": "1.0.0",
+      "API": ">=1.0.0 <2.0.0",
+      "LightStack": ">=0.0.1 <1.0.0",
+      "Changes": "Example only",
+      "Capabilities": [
+        "source.search",
+        "source.metadata"
+      ],
+      "Permissions": [
+        "network.host-allowlist"
+      ],
+      "Icon": {
+        "URL": "org.example.open-books.jpg",
+        "SHA256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "Preview": {
+        "URL": "org.example.open-books-preview.jpg",
+        "SHA256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "Package": {
+        "URL": "org.example.open-books-1.0.0.json",
+        "SHA256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      }
+    }
+  ]
+}

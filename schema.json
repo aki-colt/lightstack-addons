@@ -1,0 +1,195 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "Schema": {
+      "const": 1
+    },
+    "Entries": {
+      "type": "array",
+      "maxItems": 64,
+      "items": {
+        "type": "object",
+        "properties": {
+          "ID": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96,
+            "pattern": "^[a-z][a-z0-9-]*(\\.[a-z][a-z0-9-]*){2,7}$"
+          },
+          "Type": {
+            "enum": [
+              "theme",
+              "source"
+            ]
+          },
+          "Name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100,
+            "pattern": "^[^\\u0000-\\u001F\\u007F]+$"
+          },
+          "Description": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 600,
+            "pattern": "^[^\\u0000-\\u001F\\u007F]+$"
+          },
+          "Author": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80,
+            "pattern": "^[^\\u0000-\\u001F\\u007F]+$"
+          },
+          "Repository": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300,
+            "pattern": "^https://github\\.com/[A-Za-z0-9_-]+/[A-Za-z0-9._-]+$"
+          },
+          "Version": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 22,
+            "pattern": "^(0|[1-9][0-9]{0,5})\\.(0|[1-9][0-9]{0,5})\\.(0|[1-9][0-9]{0,5})$"
+          },
+          "API": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 55,
+            "pattern": "^>=(0|[1-9][0-9]{0,5})\\.(0|[1-9][0-9]{0,5})\\.(0|[1-9][0-9]{0,5}) <(0|[1-9][0-9]{0,5})\\.(0|[1-9][0-9]{0,5})\\.(0|[1-9][0-9]{0,5})$"
+          },
+          "LightStack": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 55,
+            "pattern": "^>=(0|[1-9][0-9]{0,5})\\.(0|[1-9][0-9]{0,5})\\.(0|[1-9][0-9]{0,5}) <(0|[1-9][0-9]{0,5})\\.(0|[1-9][0-9]{0,5})\\.(0|[1-9][0-9]{0,5})$"
+          },
+          "Changes": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 600,
+            "pattern": "^[^\\u0000-\\u001F\\u007F]+$"
+          },
+          "Capabilities": {
+            "type": "array"
+          },
+          "Permissions": {
+            "type": "array"
+          },
+          "Icon": {
+            "$ref": "#/$defs/asset"
+          },
+          "Preview": {
+            "$ref": "#/$defs/asset"
+          },
+          "Package": {
+            "$ref": "#/$defs/asset"
+          }
+        },
+        "required": [
+          "ID",
+          "Type",
+          "Name",
+          "Description",
+          "Author",
+          "Repository",
+          "Version",
+          "API",
+          "LightStack",
+          "Changes",
+          "Capabilities",
+          "Permissions",
+          "Icon",
+          "Preview",
+          "Package"
+        ],
+        "additionalProperties": false,
+        "if": {
+          "properties": {
+            "Type": {
+              "const": "theme"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "Capabilities": {
+              "type": "array",
+              "uniqueItems": true,
+              "minItems": 1,
+              "items": {
+                "enum": [
+                  "theme.palette",
+                  "theme.header"
+                ]
+              },
+              "contains": {
+                "const": "theme.palette"
+              }
+            },
+            "Permissions": {
+              "const": []
+            }
+          }
+        },
+        "else": {
+          "properties": {
+            "Capabilities": {
+              "type": "array",
+              "uniqueItems": true,
+              "minItems": 1,
+              "items": {
+                "enum": [
+                  "source.search",
+                  "source.metadata",
+                  "source.detail",
+                  "source.download"
+                ]
+              }
+            },
+            "Permissions": {
+              "type": "array",
+              "uniqueItems": true,
+              "minItems": 0,
+              "items": {
+                "enum": [
+                  "network.host-allowlist"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "Schema",
+    "Entries"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "asset": {
+      "type": "object",
+      "properties": {
+        "URL": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300,
+          "pattern": "^(https://raw\\.githubusercontent\\.com/[A-Za-z0-9_-]+/[A-Za-z0-9._-]+/[0-9a-f]{40,64}/)?[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"
+        },
+        "SHA256": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "URL",
+        "SHA256"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
